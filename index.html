@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectTopicsHub - Buy Complete Project Materials</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: #0056b3;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+            background: #003d7a;
+            padding: 0.5rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 1rem;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 2rem 0;
+        }
+        .project {
+            border: 1px solid #ddd;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            border-radius: 5px;
+        }
+        .btn {
+            display: inline-block;
+            background: #0056b3;
+            color: white;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background: #003d7a;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: 2rem;
+        }
+        #checkout-form {
+            display: none;
+            background: #f4f4f4;
+            padding: 2rem;
+            border-radius: 5px;
+            margin-top: 2rem;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 0.5rem;
+        }
+        #invoice {
+            display: none;
+            background: white;
+            padding: 2rem;
+            border: 1px solid #ddd;
+            margin-top: 2rem;
+        }
+        #toc-container {
+            display: none;
+            background: #f9f9f9;
+            padding: 2rem;
+            border: 1px solid #ddd;
+            margin-top: 2rem;
+        }
+        #toc-container h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 0.5rem;
+        }
+        .toc-section {
+            margin-bottom: 1.5rem;
+        }
+        .toc-section h3 {
+            background: #e6f0fa;
+            padding: 0.5rem;
+            border-left: 4px solid #0056b3;
+        }
+        .toc-items {
+            margin-left: 1rem;
+        }
+        .toc-items li {
+            margin-bottom: 0.5rem;
+        }
+        .back-btn {
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ProjectTopicsHub</h1>
+        <p>Your one-stop shop for complete project materials</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Project Topics</a></li>
+            <li><a href="#">How It Works</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <h2>Featured Project Topics</h2>
+        
+        <div class="project">
+            <h3>AlumLink: AI-Powered Alumni Networking Platform</h3>
+            <p><strong>Price:</strong> ₦30,000</p>
+            <p><strong>Project Structure:</strong></p>
+            <ul>
+                <li>Preliminaries (Title Page, Certification, Dedication, etc.)</li>
+                <li>5 Comprehensive Chapters</li>
+                <li>References (APA/Harvard format)</li>
+                <li>Appendices (Code Samples, Screenshots)</li>
+                <li>30+ Pages of Quality Content</li>
+            </ul>
+            <button class="btn" onclick="showTOC()">View Table of Contents</button>
+            <button class="btn" onclick="showCheckout()">Buy Now</button>
+        </div>
+        
+        <div id="toc-container">
+            <h2>Complete Table of Contents</h2>
+            <p>Below is the detailed structure of the "AlumLink: AI-Powered Alumni Networking Platform" project:</p>
+            
+            <div class="toc-section">
+                <h3>Preliminaries</h3>
+                <ul class="toc-items">
+                    <li>Title Page</li>
+                    <li>Certification</li>
+                    <li>Dedication</li>
+                    <li>Acknowledgement</li>
+                    <li>Abstract</li>
+                    <li>Table of Contents</li>
+                    <li>List of Figures/Tables</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>CHAPTER ONE: INTRODUCTION</h3>
+                <ul class="toc-items">
+                    <li>1.1 Background of the Study</li>
+                    <li>1.2 Statement of the Problem</li>
+                    <li>1.3 Aim and Objectives of the Study</li>
+                    <li>1.4 Research Questions</li>
+                    <li>1.5 Significance of the Study</li>
+                    <li>1.6 Scope of the Study</li>
+                    <li>1.7 Limitations of the Study</li>
+                    <li>1.8 Definition of Terms</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>CHAPTER TWO: LITERATURE REVIEW</h3>
+                <ul class="toc-items">
+                    <li>2.1 Concept of Alumni Networking</li>
+                    <li>2.2 Historical Evolution of Alumni Platforms</li>
+                    <li>2.3 Alumni Engagement and Career Development</li>
+                    <li>2.4 Role of Artificial Intelligence in Career Opportunities</li>
+                    <li>2.5 Existing Alumni Platforms (LinkedIn, Graduway, Almabase, etc.)</li>
+                    <li>2.6 Gaps in Existing Systems</li>
+                    <li>2.7 Theoretical Framework (e.g., Social Capital Theory, Network Theory)</li>
+                    <li>2.8 Conceptual Framework for AlumLink</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>CHAPTER THREE: SYSTEM ANALYSIS AND DESIGN</h3>
+                <ul class="toc-items">
+                    <li>3.1 Research Methodology (Agile/Waterfall)</li>
+                    <li>3.2 System Requirements (Functional & Non-Functional)</li>
+                    <li>3.3 System Architecture (AI-powered recommendation engine, Database, Admin & Alumni panels)</li>
+                    <li>3.4 Use Case Diagrams</li>
+                    <li>3.5 Entity Relationship Diagram (ERD)</li>
+                    <li>3.6 Data Flow Diagram (DFD)</li>
+                    <li>3.7 Algorithms for AI Matching & Career Recommendations</li>
+                    <li>3.8 Description of Admin Panel</li>
+                    <li>3.9 Description of Alumni Panel</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>CHAPTER FOUR: SYSTEM IMPLEMENTATION AND TESTING</h3>
+                <ul class="toc-items">
+                    <li>4.1 System Development Tools (PHP, Laravel, MySQL, AI Models, APIs, HTML/CSS/JS)</li>
+                    <li>4.2 Frontend Development (User Profiles, Alumni Dashboard, Networking Tools)</li>
+                    <li>4.3 Backend Development (Database, Authentication, Admin Control)</li>
+                    <li>4.4 Artificial Intelligence Integration (Job Matching, Career Prediction, Smart Recommendations)</li>
+                    <li>4.5 System Testing (Unit Test, Integration Test, User Acceptance Test)</li>
+                    <li>4.6 Results of Testing</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>CHAPTER FIVE: SUMMARY, CONCLUSION AND RECOMMENDATIONS</h3>
+                <ul class="toc-items">
+                    <li>5.1 Summary of Findings</li>
+                    <li>5.2 Conclusion</li>
+                    <li>5.3 Recommendations</li>
+                    <li>5.4 Future Work (e.g., Blockchain for Certificates, Mobile App Expansion, Integration with LinkedIn APIs)</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>REFERENCES</h3>
+                <ul class="toc-items">
+                    <li>(APA/Harvard format, 2020-2025 recent works)</li>
+                </ul>
+            </div>
+            
+            <div class="toc-section">
+                <h3>APPENDICES</h3>
+                <ul class="toc-items">
+                    <li>Sample Code Snippets</li>
+                    <li>Screenshots of Interfaces (Admin & Alumni Panels)</li>
+                    <li>Questionnaire/Interview (if applicable)</li>
+                </ul>
+            </div>
+            
+            <button class="btn back-btn" onclick="hideTOC()">Back to Project</button>
+            <button class="btn" onclick="showCheckout()">Buy Now</button>
+        </div>
+        
+        <div id="checkout-form">
+            <h2>Checkout</h2>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="topic">Project Topic</label>
+                    <input type="text" id="topic" value="AlumLink: AI-Powered Alumni Networking Platform" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="text" id="amount" value="₦30,000" readonly>
+                </div>
+                <button type="button" class="btn" onclick="generateInvoice()">Proceed to Payment</button>
+            </form>
+        </div>
+        
+        <div id="invoice">
+            <h2>Invoice</h2>
+            <p><strong>Invoice #:</strong> INV-<span id="invoice-number"></span></p>
+            <p><strong>Date:</strong> <span id="invoice-date"></span></p>
+            
+            <h3>Bill To:</h3>
+            <p id="invoice-name"></p>
+            <p id="invoice-email"></p>
+            <p id="invoice-phone"></p>
+            
+            <table style="width:100%; border-collapse:collapse; margin:1rem 0;">
+                <thead>
+                    <tr style="background:#f4f4f4;">
+                        <th style="padding:0.5rem; text-align:left; border:1px solid #ddd;">Item</th>
+                        <th style="padding:0.5rem; text-align:right; border:1px solid #ddd;">Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding:0.5rem; border:1px solid #ddd;" id="invoice-topic"></td>
+                        <td style="padding:0.5rem; border:1px solid #ddd; text-align:right;" id="invoice-amount"></td>
+                    </tr>
+                    <tr style="font-weight:bold;">
+                        <td style="padding:0.5rem; border:1px solid #ddd;">Total</td>
+                        <td style="padding:0.5rem; border:1px solid #ddd; text-align:right;" id="invoice-total"></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3>Payment Instructions</h3>
+            <p>Please make payment to:</p>
+            <p><strong>Bank Name:</strong> Example Bank</p>
+            <p><strong>Account Name:</strong> ProjectTopicsHub</p>
+            <p><strong>Account Number:</strong> 1234567890</p>
+            
+            <p>After payment, send proof of payment to payments@projecttopicshub.com with your invoice number.</p>
+            <p>Your project materials will be sent to your email within 24 hours of payment confirmation.</p>
+            
+            <button class="btn" onclick="window.print()">Print Invoice</button>
+            <button class="btn" onclick="downloadProject()">Download Project (After Payment)</button>
+        </div>
+    </div>
+    
+    <footer>
+        <p>ProjectTopicsHub &copy; 2023. All Rights Reserved.</p>
+    </footer>
+    
+    <script>
+        function showCheckout() {
+            document.getElementById('checkout-form').style.display = 'block';
+            document.getElementById('toc-container').style.display = 'none';
+            window.scrollTo(0, document.getElementById('checkout-form').offsetTop);
+        }
+        
+        function showTOC() {
+            document.getElementById('toc-container').style.display = 'block';
+            document.getElementById('checkout-form').style.display = 'none';
+            document.getElementById('invoice').style.display = 'none';
+            window.scrollTo(0, document.getElementById('toc-container').offsetTop);
+        }
+        
+        function hideTOC() {
+            document.getElementById('toc-container').style.display = 'none';
+        }
+        
+        function generateInvoice() {
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const topic = document.getElementById('topic').value;
+            const amount = document.getElementById('amount').value;
+            
+            // Validate form
+            if (!name || !email || !phone) {
+                alert('Please fill in all fields');
+                return;
+            }
+            
+            // Generate random invoice number
+            const invoiceNumber = Math.floor(100000 + Math.random() * 900000);
+            
+            // Set invoice date
+            const today = new Date();
+            const date = today.toLocaleDateString();
+            
+            // Populate invoice
+            document.getElementById('invoice-number').textContent = invoiceNumber;
+            document.getElementById('invoice-date').textContent = date;
+            document.getElementById('invoice-name').textContent = name;
+            document.getElementById('invoice-email').textContent = email;
+            document.getElementById('invoice-phone').textContent = phone;
+            document.getElementById('invoice-topic').textContent = topic;
+            document.getElementById('invoice-amount').textContent = amount;
+            document.getElementById('invoice-total').textContent = amount;
+            
+            // Show invoice
+            document.getElementById('checkout-form').style.display = 'none';
+            document.getElementById('toc-container').style.display = 'none';
+            document.getElementById('invoice').style.display = 'block';
+            window.scrollTo(0, document.getElementById('invoice').offsetTop);
+        }
+        
+        function downloadProject() {
+            alert('Please make payment first and send proof of payment to receive your project materials.');
+        }
+    </script>
+</body>
+</html>
